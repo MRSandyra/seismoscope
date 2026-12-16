@@ -1,0 +1,2 @@
+ Container seismoscope-test-db-1 Stopping 
+ Container seismoscope-test-db-1 Stopped 

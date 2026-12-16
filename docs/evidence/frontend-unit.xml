@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="19" failures="0" errors="0" time="0.0413998">
+    <testsuite name="tests/filters.test.ts" timestamp="2026-12-15T05:14:24.347Z" hostname="DESKTOP-SD5UMFA" tests="7" failures="0" errors="0" skipped="0" time="0.0033553">
+        <testcase classname="tests/filters.test.ts" name="recovers invalid URL start=garbage" time="0.001742">
+        </testcase>
+        <testcase classname="tests/filters.test.ts" name="recovers invalid URL start=2026-12-01" time="0.0001782">
+        </testcase>
+        <testcase classname="tests/filters.test.ts" name="recovers invalid URL bbox=142,-12,94,7" time="0.0001415">
+        </testcase>
+        <testcase classname="tests/filters.test.ts" name="recovers invalid URL min_magnitude=NaN" time="0.0000956">
+        </testcase>
+        <testcase classname="tests/filters.test.ts" name="recovers invalid URL min_depth_km=1001" time="0.0001026">
+        </testcase>
+        <testcase classname="tests/filters.test.ts" name="recovers invalid URL include_unknown_depth=maybe" time="0.0001225">
+        </testcase>
+        <testcase classname="tests/filters.test.ts" name="preserves valid offset and explicit unknown flags" time="0.000121">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/geometry.test.ts" timestamp="2026-12-15T05:14:24.349Z" hostname="DESKTOP-SD5UMFA" tests="9" failures="0" errors="0" skipped="0" time="0.0034881">
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; has three independently known axis landmarks" time="0.0013092">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; round trips 110,-7" time="0.0001836">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; round trips -170,40" time="0.0000844">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; round trips 179,-50" time="0.0000778">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; round trips -90,-10" time="0.000076">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; measures quarter equator and transect signs" time="0.0002353">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; rejects invalid endpoints and width" time="0.0001561">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; encodes exact bins and unknown honestly" time="0.000123">
+        </testcase>
+        <testcase classname="tests/geometry.test.ts" name="Spherical coordinate contract &gt; resamples on the great circle" time="0.0002659">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/replay.test.ts" timestamp="2026-12-15T05:14:24.350Z" hostname="DESKTOP-SD5UMFA" tests="2" failures="0" errors="0" skipped="0" time="0.0092901">
+        <testcase classname="tests/replay.test.ts" name="orders tied timestamps by stable ID and freezes all version parameters" time="0.0083611">
+        </testcase>
+        <testcase classname="tests/replay.test.ts" name="caps background deltas and pauses at the end" time="0.0001898">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/section.test.tsx" timestamp="2026-12-15T05:14:24.351Z" hostname="DESKTOP-SD5UMFA" tests="1" failures="0" errors="0" skipped="0" time="0.0252663">
+        <testcase classname="tests/section.test.tsx" name="keeps negative depth above zero, excludes null and synchronizes SVG selection" time="0.0245867">
+        </testcase>
+    </testsuite>
+</testsuites>

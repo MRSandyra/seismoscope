@@ -1,0 +1,70 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 482B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#2 DONE 1.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 206B done
+#3 DONE 0.0s
+
+#4 [build 1/6] FROM docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#4 resolve docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 392.09kB 0.0s done
+#5 DONE 0.1s
+
+#6 [build 2/6] WORKDIR /app
+#6 CACHED
+
+#7 [build 3/6] COPY frontend/package*.json ./
+#7 CACHED
+
+#8 [build 4/6] RUN npm ci
+#8 CACHED
+
+#9 [build 5/6] COPY frontend/ ./
+#9 DONE 0.1s
+
+#10 [build 6/6] RUN npm run build
+#10 0.356 
+#10 0.356 > seismoscope-web@0.1.0 build
+#10 0.356 > tsc --noEmit && vite build
+#10 0.356 
+#10 3.594 vite v8.4.3 building client environment for production...
+#10 3.619 transforming...
+#10 3.763 ✓ 621 modules transformed.
+#10 3.835 rendering chunks...
+#10 3.930 computing gzip size...
+#10 3.939 dist/index.html                             0.57 kB │ gzip:   0.34 kB
+#10 3.939 dist/assets/index-Ds32c2rd.css             10.17 kB │ gzip:   2.86 kB
+#10 3.939 dist/assets/rolldown-runtime-BLXQ4ufn.js    0.77 kB │ gzip:   0.44 kB
+#10 3.939 dist/assets/index-KsbTni2u.js             272.51 kB │ gzip:  84.61 kB
+#10 3.939 dist/assets/three-DH6XlXZ-.js             944.65 kB │ gzip: 250.99 kB
+#10 3.939 
+#10 3.940 [plugin builtin:vite-reporter] 
+#10 3.940 (!) Some chunks are larger than 500 kB after minification. Consider:
+#10 3.940 - Using dynamic import() to code-split the application
+#10 3.940 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+#10 3.940 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#10 3.942 ✓ built in 347ms
+#10 DONE 4.0s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 10.9s done
+#11 exporting manifest sha256:576f900e8f868aa1a86a02e3403fb9284ee7420f6f561aa03b5e49720b035b55 0.0s done
+#11 exporting config sha256:cfacf97ba5b0c3abf4dd90ca7626510cce39c4676be63860a131064eddcf5a84 0.0s done
+#11 exporting attestation manifest sha256:b91cae5d2cbadcc7ec01fbc6672a18cd1fc2d9b5f46eaf4d06677abb14381899 0.0s done
+#11 exporting manifest list sha256:6af19cffb8ce4987d24f00ae7bdeb197955cdb71ebbd4e4e2e4262acb8e026b4
+#11 exporting manifest list sha256:6af19cffb8ce4987d24f00ae7bdeb197955cdb71ebbd4e4e2e4262acb8e026b4 0.0s done
+#11 naming to docker.io/library/seismoscope-web-build:0.1.0 done
+#11 unpacking to docker.io/library/seismoscope-web-build:0.1.0
+#11 unpacking to docker.io/library/seismoscope-web-build:0.1.0 3.6s done
+#11 DONE 14.7s
+WARNING: current commit information was not captured by the build: failed to read current commit information with git rev-parse --is-inside-work-tree

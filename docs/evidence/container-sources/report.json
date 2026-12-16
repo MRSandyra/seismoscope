@@ -1,0 +1,120 @@
+{
+  "checked_at": "2026-12-15T04:59:26.907Z",
+  "client": "worker httpx (container)",
+  "checks": [
+    {
+      "name": "all_hour",
+      "status": "verified",
+      "checked_at": "2026-12-15T04:59:27.504Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:59:00 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:59:00 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "source_generated_at": "2026-12-15T04:59:00.000Z",
+      "generated_age_seconds": 27.504996,
+      "count": 13,
+      "sha256": "8eb65f41c58c54f7f08c95d7b09421dcd4d933c6e437a094fd735027fe5d4b8d",
+      "body": "all_hour.geojson",
+      "invalid_features": [],
+      "sample": {
+        "event_id": "nc75478466",
+        "longitude": -122.782836914062,
+        "latitude": 38.8386650085449,
+        "depth_km": 1.76999998092651,
+        "magnitude": 0.54,
+        "magnitude_type": "md",
+        "origin_at": "2026-12-15T04:56:02.630Z",
+        "source_updated_at": "2026-12-15T04:57:40.371Z",
+        "place": "5 km WNW of Cobb, CA",
+        "review_status": "automatic",
+        "event_type": "earthquake",
+        "is_deleted": false,
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478466",
+        "source_identifiers": {
+          "net": "nc",
+          "code": "75478466",
+          "ids": ",nc75478466,"
+        }
+      }
+    },
+    {
+      "name": "all_day",
+      "status": "verified",
+      "checked_at": "2026-12-15T04:59:27.700Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:58:30 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:58:30 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "source_generated_at": "2026-12-15T04:58:30.000Z",
+      "generated_age_seconds": 57.700968,
+      "count": 235,
+      "sha256": "033edadd1e80e08e8627004f08ad45d854d1ff6fd5b2c39d01fa5a95e731a32a",
+      "body": "all_day.geojson",
+      "invalid_features": [],
+      "sample": {
+        "event_id": "nc75478466",
+        "longitude": -122.782836914062,
+        "latitude": 38.8386650085449,
+        "depth_km": 1.76999998092651,
+        "magnitude": 0.54,
+        "magnitude_type": "md",
+        "origin_at": "2026-12-15T04:56:02.630Z",
+        "source_updated_at": "2026-12-15T04:57:40.371Z",
+        "place": "5 km WNW of Cobb, CA",
+        "review_status": "automatic",
+        "event_type": "earthquake",
+        "is_deleted": false,
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478466",
+        "source_identifiers": {
+          "net": "nc",
+          "code": "75478466",
+          "ids": ",nc75478466,"
+        }
+      }
+    },
+    {
+      "name": "catalog",
+      "status": "verified",
+      "checked_at": "2026-12-15T04:59:28.061Z",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08T04%3A59%3A26.907Z&endtime=2026-12-15T04%3A59%3A26.907Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time&limit=3&nodata=204&includedeleted=true",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:59:26 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:59:26 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "source_generated_at": "2026-12-15T04:59:26.000Z",
+      "generated_age_seconds": 2.061895,
+      "count": 3,
+      "sha256": "b484bd37102038d9d5c178258a28fcd0c8fb8a9d6dd4a9b40ad75c6e70995975",
+      "body": "catalog.geojson",
+      "invalid_features": [],
+      "sample": {
+        "event_id": "us7000u694",
+        "longitude": 125.3333,
+        "latitude": 5.4061,
+        "depth_km": 77.804,
+        "magnitude": 4.7,
+        "magnitude_type": "mb",
+        "origin_at": "2026-12-15T02:25:40.376Z",
+        "source_updated_at": "2026-12-15T02:44:54.040Z",
+        "place": "14 km W of Sarangani, Philippines",
+        "review_status": "reviewed",
+        "event_type": "earthquake",
+        "is_deleted": false,
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+        "source_identifiers": {
+          "net": "us",
+          "code": "7000u694",
+          "ids": ",us7000u694,"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+ Container seismoscope-live-api-1 Recreate 
+ Container seismoscope-live-api-1 Recreated 
+ Container seismoscope-live-api-1 Starting 
+ Container seismoscope-live-api-1 Started 
+ Container seismoscope-live-api-1 Waiting 
+container seismoscope-live-api-1 is unhealthy

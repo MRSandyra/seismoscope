@@ -1,0 +1,460 @@
+{
+  "host": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "ram_bytes": 34028838912,
+    "free_bytes": 14023348224,
+    "cpu": "Intel(R) Core(TM) i5-14600K",
+    "disk": {
+      "type": 0,
+      "bsize": 4096,
+      "frsize": 4096,
+      "blocks": 165491711,
+      "bfree": 125893121,
+      "bavail": 125893121,
+      "files": 0,
+      "ffree": 0
+    }
+  },
+  "npm": {
+    "react": {
+      "version": "19.3.1",
+      "license": "MIT",
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "react-dom": {
+      "version": "19.3.1",
+      "license": "MIT",
+      "peerDependencies": {
+        "react": "^19.3.1"
+      }
+    },
+    "@react-three/fiber": {
+      "version": "9.8.2",
+      "license": "MIT",
+      "peerDependencies": {
+        "expo": ">=43.0",
+        "react": ">=19 <19.4",
+        "three": ">=0.156",
+        "expo-gl": ">=11.0",
+        "react-dom": ">=19 <19.4",
+        "expo-asset": ">=8.4",
+        "react-native": ">=0.78",
+        "expo-file-system": ">=11.0"
+      }
+    },
+    "@react-three/drei": {
+      "version": "10.7.9",
+      "license": "MIT",
+      "peerDependencies": {
+        "react": "^19",
+        "three": ">=0.159",
+        "react-dom": "^19",
+        "@react-three/fiber": "^9.0.0"
+      }
+    },
+    "three": {
+      "version": "0.187.0",
+      "license": "MIT"
+    },
+    "@tanstack/react-query": {
+      "version": "5.108.7",
+      "license": "MIT",
+      "peerDependencies": {
+        "react": "^18 || ^19",
+        "@types/react": "^18 || ^19"
+      }
+    },
+    "zustand": {
+      "version": "5.1.0",
+      "license": "MIT",
+      "engines": {
+        "node": ">=12.20.0"
+      },
+      "peerDependencies": {
+        "immer": ">=9.0.6",
+        "react": ">=18.0.0",
+        "@types/react": ">=18.0.0",
+        "use-sync-external-store": ">=1.2.0"
+      }
+    },
+    "vite": {
+      "version": "8.4.3",
+      "license": "MIT",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "peerDependencies": {
+        "tsx": "^4.8.1",
+        "jiti": ">=1.21.0",
+        "less": "^4.0.0",
+        "sass": "^1.70.0",
+        "yaml": "^2.4.2",
+        "stylus": ">=0.54.8",
+        "terser": "^5.16.0",
+        "esbuild": "^0.27.0 || ^0.28.0",
+        "sugarss": "^5.0.0",
+        "@types/node": "^20.19.0 || >=22.12.0",
+        "sass-embedded": "^1.70.0",
+        "@vitejs/devtools": "^0.7.1 || ^0.8.0 || ^0.9.0"
+      }
+    },
+    "@vitejs/plugin-react": {
+      "version": "6.3.1",
+      "license": "MIT",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "peerDependencies": {
+        "vite": "^8.0.0",
+        "oxc-transform-react": ">=0.152.0 <0.157.0",
+        "@rolldown/plugin-babel": "^0.1.7 || ^0.2.0 || ^0.3.0",
+        "babel-plugin-react-compiler": "^1.0.0"
+      }
+    },
+    "typescript": {
+      "version": "7.0.2",
+      "license": "Apache-2.0",
+      "engines": {
+        "node": ">=16.20.0"
+      }
+    },
+    "@types/react": {
+      "version": "19.3.4",
+      "license": "MIT",
+      "peerDependencies": {}
+    },
+    "@types/react-dom": {
+      "version": "19.3.0",
+      "license": "MIT",
+      "peerDependencies": {
+        "@types/react": "^19.3.0"
+      }
+    },
+    "@types/three": {
+      "version": "0.187.0",
+      "license": "MIT",
+      "peerDependencies": {}
+    },
+    "vitest": {
+      "version": "5.1.2",
+      "license": "MIT",
+      "engines": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "peerDependencies": {
+        "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+        "jsdom": "*",
+        "happy-dom": "*",
+        "@vitest/ui": "5.1.2",
+        "@types/node": "^22.0.0 || >=24.0.0",
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@vitest/coverage-v8": "5.1.2",
+        "@vitest/browser-preview": "5.1.2",
+        "@vitest/coverage-istanbul": "5.1.2",
+        "@vitest/browser-playwright": "5.1.2",
+        "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0"
+      }
+    },
+    "@testing-library/react": {
+      "version": "16.3.3",
+      "license": "MIT",
+      "engines": {
+        "node": ">=18"
+      },
+      "peerDependencies": {
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0",
+        "@types/react": "^18.0.0 || ^19.0.0",
+        "@types/react-dom": "^18.0.0 || ^19.0.0",
+        "@testing-library/dom": "^10.0.0"
+      }
+    },
+    "@testing-library/jest-dom": {
+      "version": "8.0.0",
+      "license": "MIT",
+      "engines": {
+        "npm": ">=6",
+        "node": ">=22",
+        "yarn": ">=1"
+      },
+      "peerDependencies": {
+        "vitest": ">=5 <6",
+        "@testing-library/dom": ">=10 <11"
+      }
+    },
+    "jsdom": {
+      "version": "31.3.0",
+      "license": "MIT",
+      "engines": {
+        "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+      },
+      "peerDependencies": {
+        "@napi-rs/canvas": "^1.0.13"
+      }
+    },
+    "eslint": {
+      "version": "10.17.0",
+      "license": "MIT",
+      "engines": {
+        "node": "^20.19.0 || ^22.13.0 || >=24"
+      },
+      "peerDependencies": {
+        "jiti": "*"
+      }
+    },
+    "@eslint/js": {
+      "version": "10.0.1",
+      "license": "MIT",
+      "engines": {
+        "node": "^20.19.0 || ^22.13.0 || >=24"
+      },
+      "peerDependencies": {
+        "eslint": "^10.0.0"
+      }
+    },
+    "typescript-eslint": {
+      "version": "8.76.0",
+      "license": "MIT",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "peerDependencies": {
+        "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      }
+    },
+    "eslint-plugin-react-hooks": {
+      "version": "7.1.1",
+      "license": "MIT",
+      "engines": {
+        "node": ">=18"
+      },
+      "peerDependencies": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      }
+    },
+    "eslint-plugin-react-refresh": {
+      "version": "0.5.8",
+      "license": "MIT",
+      "peerDependencies": {
+        "eslint": "^9 || ^10"
+      }
+    },
+    "globals": {
+      "version": "17.15.0",
+      "license": "MIT",
+      "engines": {
+        "node": ">=18"
+      }
+    },
+    "@playwright/test": {
+      "version": "1.66.0",
+      "license": "Apache-2.0",
+      "engines": {
+        "node": ">=20"
+      }
+    },
+    "@axe-core/playwright": {
+      "version": "4.14.1",
+      "license": "MPL-2.0",
+      "engines": {
+        "node": ">=22.12.0"
+      },
+      "peerDependencies": {
+        "playwright-core": ">= 1.0.0"
+      }
+    },
+    "openapi-typescript": {
+      "version": "7.13.0",
+      "license": "MIT",
+      "peerDependencies": {
+        "typescript": "^5.x"
+      }
+    },
+    "@types/node": {
+      "version": "26.6.12",
+      "license": "MIT",
+      "peerDependencies": {}
+    }
+  },
+  "pypi": {
+    "fastapi": {
+      "version": "0.168.1",
+      "requires_python": ">=3.11",
+      "license": "MIT"
+    },
+    "pydantic": {
+      "version": "2.14.4",
+      "requires_python": ">=3.10",
+      "license": "MIT"
+    },
+    "uvicorn": {
+      "version": "0.57.0",
+      "requires_python": ">=3.11",
+      "license": "BSD-3-Clause"
+    },
+    "sqlalchemy": {
+      "version": "2.1.10",
+      "requires_python": ">=3.11",
+      "license": "MIT"
+    },
+    "psycopg": {
+      "version": "3.3.10",
+      "requires_python": ">=3.10",
+      "license": "LGPL-3.0-only"
+    },
+    "alembic": {
+      "version": "1.20.1",
+      "requires_python": ">=3.10",
+      "license": "MIT"
+    },
+    "httpx": {
+      "version": "0.29.0",
+      "requires_python": ">=3.10",
+      "license": "BSD-3-Clause"
+    },
+    "typer": {
+      "version": "0.29.3",
+      "requires_python": ">=3.11",
+      "license": "MIT"
+    },
+    "pydantic-settings": {
+      "version": "2.16.4",
+      "requires_python": ">=3.11",
+      "license": "MIT"
+    },
+    "structlog": {
+      "version": "26.1.0",
+      "requires_python": ">=3.10",
+      "license": "MIT OR Apache-2.0"
+    },
+    "pytest": {
+      "version": "9.2.0",
+      "requires_python": ">=3.10",
+      "license": "MIT"
+    },
+    "respx": {
+      "version": "0.23.1",
+      "requires_python": ">=3.8",
+      "license": "BSD-3-Clause"
+    },
+    "ruff": {
+      "version": "0.17.7",
+      "requires_python": ">=3.7",
+      "license": "MIT"
+    },
+    "mypy": {
+      "version": "2.4.1",
+      "requires_python": ">=3.10",
+      "license": "MIT"
+    },
+    "uv": {
+      "version": "0.13.15",
+      "requires_python": ">=3.8",
+      "license": "MIT OR Apache-2.0"
+    },
+    "pyshp": {
+      "version": "3.2.0",
+      "requires_python": ">=3.10",
+      "license": "MIT"
+    }
+  },
+  "images": {
+    "postgis/postgis": {
+      "tag": "18-3.7",
+      "status": 200,
+      "digest": "sha256:7ef5be7f9886f2e5d47862ab9beb1f69e773e72d0148efaf77354784ed532142",
+      "sha256": "7ef5be7f9886f2e5d47862ab9beb1f69e773e72d0148efaf77354784ed532142"
+    },
+    "library/node": {
+      "tag": "24.24.0-alpine",
+      "status": 200,
+      "digest": "sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4",
+      "sha256": "0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4"
+    },
+    "library/python": {
+      "tag": "3.12.16-slim",
+      "status": 200,
+      "digest": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+      "sha256": "5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    },
+    "library/nginx": {
+      "tag": "stable-alpine",
+      "status": 200,
+      "digest": "sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce",
+      "sha256": "83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce"
+    }
+  },
+  "coastline_links": [
+    "https://www.naturalearthdata.com/http//www.naturalearthdata.com/download/110m/physical/ne_110m_coastline.zip",
+    "https://www.naturalearthdata.com/http//www.naturalearthdata.com/download/110m/physical/ne_110m_coastline.zip"
+  ],
+  "requests": [
+    {
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 03:57:56 GMT",
+        "etag": null,
+        "last-modified": "Tue, 15 Dec 2026 03:57:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "docker-content-digest": null
+      },
+      "sha256": "49f07f2ed296ffaf4ba88da0c64bb0dead588eee8a83314d2a412b98d1a1a585",
+      "bytes": 7602,
+      "file": "docs/evidence/all_hour.geojson",
+      "metadata": {
+        "generated": 1797307076000,
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+        "title": "USGS All Earthquakes, Past Hour",
+        "status": 200,
+        "api": "2.8.2",
+        "count": 10
+      },
+      "count": 10,
+      "generated_age_seconds": 2.128
+    },
+    {
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 03:57:00 GMT",
+        "etag": null,
+        "last-modified": "Tue, 15 Dec 2026 03:57:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "docker-content-digest": null
+      },
+      "sha256": "b52869a76c099a5d8ff8a259d3dbb93771f506f7d89b4b1f38d19a1a7c18085c",
+      "bytes": 165242,
+      "file": "docs/evidence/all_day.geojson",
+      "metadata": {
+        "generated": 1797307020000,
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+        "title": "USGS All Earthquakes, Past Day",
+        "status": 200,
+        "api": "2.8.2",
+        "count": 232
+      },
+      "count": 232,
+      "generated_age_seconds": 58.349
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08T03%3A57%3A58.349Z&endtime=2026-12-15T03%3A57%3A58.349Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time&limit=3&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 03:57:57 GMT",
+        "etag": null,
+        "last-modified": "Tue, 15 Dec 2026 03:57:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "docker-content-digest": null
+      },
+      "sha256": "4294378f88e6043b694e0db253118c6fb01f371a59ec5b98ba2fd4e40a16dab5",
+      "bytes": 2595,
+      "file": "docs/evidence/catalog-smoke.geojson"
+    }
+  ]
+}

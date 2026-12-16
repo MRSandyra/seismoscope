@@ -1,0 +1,172 @@
+ Image seismoscope-web:0.1.0 Building 
+ Image seismoscope-backend:0.1.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.44kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 820B done
+#2 DONE 0.0s
+
+#3 [web internal] load build definition from Dockerfile
+#3 transferring dockerfile: 482B done
+#3 DONE 0.0s
+
+#4 [api internal] load metadata for docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 DONE 0.1s
+
+#5 [web internal] load metadata for docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#5 DONE 0.1s
+
+#6 [web internal] load metadata for docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#6 DONE 0.1s
+
+#7 [web internal] load .dockerignore
+#7 transferring context: 206B done
+#7 DONE 0.0s
+
+#8 [web internal] load build context
+#8 DONE 0.0s
+
+#9 [api internal] load build context
+#9 DONE 0.0s
+
+#10 [web build 1/6] FROM docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#10 resolve docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 0.1s done
+#10 DONE 0.1s
+
+#11 [web stage-1 1/3] FROM docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#11 resolve docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce 0.1s done
+#11 DONE 0.1s
+
+#12 [api build 1/7] FROM docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#12 resolve docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#12 DONE 0.1s
+
+#8 [web internal] load build context
+#8 transferring context: 385.20kB 0.1s done
+#8 DONE 0.1s
+
+#9 [api internal] load build context
+#9 transferring context: 221.35kB 0.0s done
+#9 DONE 0.1s
+
+#13 [web build 3/6] COPY frontend/package*.json ./
+#13 CACHED
+
+#14 [web build 2/6] WORKDIR /app
+#14 CACHED
+
+#15 [web build 4/6] RUN npm ci
+#15 CACHED
+
+#16 [api build 3/7] WORKDIR /app/backend
+#16 CACHED
+
+#17 [api build 2/7] RUN pip install --no-cache-dir uv==0.13.15
+#17 CACHED
+
+#18 [api build 4/7] COPY backend/pyproject.toml backend/uv.lock ./
+#18 CACHED
+
+#19 [api build 5/7] RUN uv sync --frozen --no-dev --no-install-project
+#19 CACHED
+
+#20 [web build 5/6] COPY frontend/ ./
+#20 DONE 0.1s
+
+#21 [api build 6/7] COPY backend/ ./
+#21 DONE 0.1s
+
+#22 [api build 7/7] RUN uv sync --frozen --no-dev
+#22 0.398    Building seismoscope @ file:///app/backend
+#22 1.115       Built seismoscope @ file:///app/backend
+#22 1.117 Prepared 1 package in 719ms
+#22 1.118 Installed 1 package in 1ms
+#22 1.118  + seismoscope==0.1.0 (from file:///app/backend)
+#22 DONE 1.2s
+
+#23 [api stage-1 2/6] RUN groupadd -g 10001 app && useradd -u 10001 -g app -m app
+#23 CACHED
+
+#24 [api stage-1 3/6] WORKDIR /app/backend
+#24 CACHED
+
+#25 [api stage-1 4/6] COPY --from=build --chown=app:app /app/backend /app/backend
+#25 DONE 0.2s
+
+#26 [web build 6/6] RUN npm run build
+#26 0.454 
+#26 0.454 > seismoscope-web@0.1.0 build
+#26 0.454 > tsc --noEmit && vite build
+#26 0.454 
+#26 ...
+
+#27 [api stage-1 5/6] COPY --chown=app:app data /app/data
+#27 DONE 0.2s
+
+#28 [api stage-1 6/6] RUN mkdir /app/storage && chown app:app /app/storage
+#28 DONE 0.3s
+
+#26 [web build 6/6] RUN npm run build
+#26 3.284 vite v8.4.3 building client environment for production...
+#26 3.308 transforming...
+#26 3.446 ✓ 621 modules transformed.
+#26 3.521 rendering chunks...
+#26 3.622 computing gzip size...
+#26 3.632 dist/index.html                             0.57 kB │ gzip:   0.35 kB
+#26 3.632 dist/assets/index-B3W5Yp6D.css             10.17 kB │ gzip:   2.86 kB
+#26 3.632 dist/assets/rolldown-runtime-BLXQ4ufn.js    0.77 kB │ gzip:   0.44 kB
+#26 3.632 dist/assets/index-CBYfBi79.js             271.97 kB │ gzip:  84.41 kB
+#26 3.632 dist/assets/three-DH6XlXZ-.js             944.65 kB │ gzip: 250.99 kB
+#26 3.632 
+#26 3.633 [plugin builtin:vite-reporter] 
+#26 3.633 (!) Some chunks are larger than 500 kB after minification. Consider:
+#26 3.633 - Using dynamic import() to code-split the application
+#26 3.633 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+#26 3.633 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#26 3.635 ✓ built in 349ms
+#26 DONE 3.7s
+
+#29 [api] exporting to image
+#29 exporting layers 1.4s done
+#29 exporting manifest sha256:e48c28862cfa77eddfbf91e6e824a811e30c4123d008b1ee5b3decaaf8aa1375 0.0s done
+#29 exporting config sha256:c1d33afa9c62698ed2633b183f7b5e1eb7cb62b00c0bc80b00eb6cd6a89ad987 0.0s done
+#29 exporting attestation manifest sha256:55f44846f5ad2a82ef03e5660106fc5ee0679a0cd96b9314f2974c390cc194c8 0.0s done
+#29 exporting manifest list sha256:6033b0ed65d47e165e8aa8bd066bf111bea2b44e0f7823da6c8c01c1beed9b79 0.0s done
+#29 naming to docker.io/library/seismoscope-backend:0.1.0 done
+#29 unpacking to docker.io/library/seismoscope-backend:0.1.0
+#29 ...
+
+#30 [web stage-1 2/3] COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf
+#30 CACHED
+
+#31 [web stage-1 3/3] COPY --from=build /app/dist /usr/share/nginx/html
+#31 DONE 0.1s
+
+#32 [web] exporting to image
+#32 ...
+
+#29 [api] exporting to image
+#29 unpacking to docker.io/library/seismoscope-backend:0.1.0 0.5s done
+#29 DONE 2.2s
+
+#32 [web] exporting to image
+#32 exporting layers 0.3s done
+#32 exporting manifest sha256:f832deb0348a71623bf8f58e7541569d93bb1d92d1a78354e402c39c3e1bb873 0.0s done
+#32 exporting config sha256:72c4e07e57204fa7dbfcaa5714cac2e6272572ee52149e8d174b21c8f9870501 0.0s done
+#32 exporting attestation manifest sha256:729a16b44ccb674195a3ce2d42cc9b5faa9ce9ddb337dcf1fc541a315184773c
+#32 exporting attestation manifest sha256:729a16b44ccb674195a3ce2d42cc9b5faa9ce9ddb337dcf1fc541a315184773c 0.1s done
+#32 exporting manifest list sha256:502351275c592d26a0c2fce6feb40aada1edfd3e69336118fc43e4658ae87b59 0.1s done
+#32 naming to docker.io/library/seismoscope-web:0.1.0
+#32 naming to docker.io/library/seismoscope-web:0.1.0 0.0s done
+#32 unpacking to docker.io/library/seismoscope-web:0.1.0 0.1s done
+#32 DONE 0.7s
+
+#33 [api] resolving provenance for metadata file
+#33 DONE 0.0s
+
+#34 [web] resolving provenance for metadata file
+#34 DONE 0.0s
+ Image seismoscope-backend:0.1.0 Built 
+ Image seismoscope-web:0.1.0 Built 

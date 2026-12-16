@@ -1,0 +1,33 @@
+[
+  {
+    "path": "health/live",
+    "status": 200,
+    "body": {
+      "status": "alive"
+    }
+  },
+  {
+    "path": "health/ready",
+    "status": 503,
+    "body": {
+      "error": {
+        "code": "database_unavailable",
+        "message": "Database belum siap. Periksa layanan lokal.",
+        "request_id": "3e52c8b7-176a-4c9c-bdac-070845a40aad",
+        "details": {}
+      }
+    }
+  },
+  {
+    "path": "api/v1/source-status",
+    "status": 503,
+    "body": {
+      "error": {
+        "code": "database_unavailable",
+        "message": "Database belum siap. Periksa layanan lokal.",
+        "request_id": "96bd15c5-b740-4270-8165-5ae61475be55",
+        "details": {}
+      }
+    }
+  }
+]

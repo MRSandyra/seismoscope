@@ -1,0 +1,14 @@
+.git
+.env
+.tools
+**/node_modules
+**/.venv
+**/__pycache__
+**/dist
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/test-results
+frontend/docs
+docs/evidence
+storage

@@ -1,0 +1,15 @@
+ dataset_id | count 
+------------+-------
+ demo-v1    |    20
+(1 row)
+
+ count 
+-------
+    20
+(1 row)
+
+ version_num 
+-------------
+ 0001
+(1 row)
+

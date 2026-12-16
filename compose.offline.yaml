@@ -1,0 +1,7 @@
+networks:
+  default:
+    internal: true
+  ingress:
+services:
+  web:
+    networks: [default, ingress]

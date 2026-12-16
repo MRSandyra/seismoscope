@@ -1,0 +1,59 @@
+{
+  checked_at: '2026-12-15T05:11:13.309Z',
+  host: {
+    cpu: 'Intel(R) Core(TM) i5-14600K',
+    ram_bytes: 34028838912,
+    node: 'v26.13.0',
+    platform: 'win32'
+  },
+  smoke: {
+    duration_seconds: 306.619,
+    samples: 18,
+    feed_cycles_total_logs: 7,
+    feed_cycles_within_window: 6,
+    generated_times: [
+      '2026-12-15T04:27:30.000Z',
+      '2026-12-15T04:28:30.000Z',
+      '2026-12-15T04:29:30.000Z',
+      '2026-12-15T04:30:30.000Z',
+      '2026-12-15T04:31:30.000Z',
+      '2026-12-15T04:32:30.000Z',
+      '2026-12-15T04:33:30.000Z'
+    ],
+    peak_sampled_container_memory_bytes: 796393471.9999999,
+    final_count: 126
+  },
+  api: { p95_ms: 314.14009999934933, target_met: true },
+  globe: {
+    median_fps: 33.333333333333336,
+    long_tasks: 0,
+    gpu_before: { created: 12, deleted: 0 },
+    gpu_after: { created: 12, deleted: 0 },
+    heap_before: 19734894,
+    heap_after: 28229941,
+    browser_process_peak_rss_bytes: 561623040
+  },
+  depth: {
+    median_fps: 38.46153846153846,
+    long_tasks: 0,
+    gpu_before: { created: 14, deleted: 0 },
+    gpu_after: { created: 14, deleted: 0 },
+    heap_before: 28292112,
+    heap_after: 33321339,
+    browser_process_peak_rss_bytes: 608673792
+  },
+  limitations: [
+    'Container cgroup peaks, browser process peaks and build RSS are scoped measurements; not the entire host or every future dataset',
+    'Renderer is SwiftShader software, not user GPU',
+    'Visual FPS comes from actual instanced draw call intervals, not browser RAF alone',
+    'API benchmark uses host Python API plus container PostGIS; container startup/build measured separately'
+  ],
+  bootstrap: {
+    metrics: [ [Object], [Object], [Object] ],
+    project: 'seismoscope-bootstrap-test',
+    kind: 'fresh live 30-day bootstrap',
+    sum_individual_peaks_bytes: 462475264,
+    checked_at: '2026-12-15T05:04:13.5488950Z'
+  },
+  build_max_process_rss_bytes: 576266240
+}

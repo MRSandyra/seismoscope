@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "dataset_id": "demo-v1",
+  "title": "Indonesia dan sekitarnya",
+  "provider": "USGS",
+  "capture_start": "2026-12-08T04:08:17.000Z",
+  "capture_end": "2026-12-15T04:08:17.000Z",
+  "snapshot_at": "2026-12-15T04:08:22.790Z",
+  "fetched_at": "2026-12-15T04:08:22.790Z",
+  "source_generated_at": [
+    "2026-12-15T04:08:18.000Z",
+    "2026-12-15T04:08:19.000Z",
+    "2026-12-15T04:08:19.000Z",
+    "2026-12-15T04:08:19.000Z",
+    "2026-12-15T04:08:20.000Z",
+    "2026-12-15T04:08:20.000Z",
+    "2026-12-15T04:08:21.000Z"
+  ],
+  "bbox": [
+    94,
+    -12,
+    142,
+    7
+  ],
+  "acquisition_min_magnitude": 3.5,
+  "event_count": 20,
+  "requests": [
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08T04%3A08%3A17.000Z&endtime=2026-12-09T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:18 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:18 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "feb0a0cdf5e8b3cb1cbce0e485d2f993f484d1aa1b308712e08b43d23eb9d370",
+      "body": "capture/feb0a0cdf5e8b3cb1cbce0e485d2f993f484d1aa1b308712e08b43d23eb9d370.geojson",
+      "fetched_at": "2026-12-15T04:08:20.186Z"
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-09T04%3A08%3A17.000Z&endtime=2026-12-10T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:19 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:19 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "2d0616153c59236daa7a42a492f4d3249172cf93751c0f925a1da42b395da292",
+      "body": "capture/2d0616153c59236daa7a42a492f4d3249172cf93751c0f925a1da42b395da292.geojson",
+      "fetched_at": "2026-12-15T04:08:20.749Z"
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-10T04%3A08%3A17.000Z&endtime=2026-12-11T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:19 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:19 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "8388c34ba3f24609947550c50dc4e6c317e1ccb5d4ec9d51eaece395a4868660",
+      "body": "capture/8388c34ba3f24609947550c50dc4e6c317e1ccb5d4ec9d51eaece395a4868660.geojson",
+      "fetched_at": "2026-12-15T04:08:21.115Z"
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-11T04%3A08%3A17.000Z&endtime=2026-12-12T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:19 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:19 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "29306a23971c55cd2738cb064815a428720455ab0104bae5706b19baf2cdede0",
+      "body": "capture/29306a23971c55cd2738cb064815a428720455ab0104bae5706b19baf2cdede0.geojson",
+      "fetched_at": "2026-12-15T04:08:21.485Z"
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-12T04%3A08%3A17.000Z&endtime=2026-12-13T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:20 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:20 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "1f44027a6971175fd32413c4be34795491ab76b77ad90755e8fe7c90fca01559",
+      "body": "capture/1f44027a6971175fd32413c4be34795491ab76b77ad90755e8fe7c90fca01559.geojson",
+      "fetched_at": "2026-12-15T04:08:22.045Z"
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-13T04%3A08%3A17.000Z&endtime=2026-12-14T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:20 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:20 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "e8378583acb64dfe0507ddf2a9b6d182279f886eadc622cba49e0d17ddb7b101",
+      "body": "capture/e8378583acb64dfe0507ddf2a9b6d182279f886eadc622cba49e0d17ddb7b101.geojson",
+      "fetched_at": "2026-12-15T04:08:22.419Z"
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-14T04%3A08%3A17.000Z&endtime=2026-12-15T04%3A08%3A17.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:21 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:21 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "2d945b87fb6215fb41e29dc7bd2b7904efd2f0e74ddc60f6f32b72408c8e0699",
+      "body": "capture/2d945b87fb6215fb41e29dc7bd2b7904efd2f0e74ddc60f6f32b72408c8e0699.geojson",
+      "fetched_at": "2026-12-15T04:08:22.789Z"
+    }
+  ],
+  "file_hashes": {
+    "events.geojson": "9116adf57d53d4ff9b1451f03d392541e0260b8a9f17a24ac703aa0e39650ce9",
+    "source-status.json": "373092c4c659b52f6ab68bc8e6c076ebb2611dc945b0b0cf051d30cb333e1945"
+  },
+  "reference_coastline": {
+    "name": "Natural Earth 1:110m coastline",
+    "version": "4.1.0",
+    "fetched_at": "2026-12-15T04:09:35.539Z",
+    "url": "https://api.github.com/repos/nvkelso/natural-earth-vector/git/blobs/0dde16b6687ab562b2ca8864bb1b8828b4093c99",
+    "original_sha256": "851f581ff5ffb844deed8ae1a9ce22e3c4bb3d74fa342cadb5d8e39b41ae7c3c",
+    "output_sha256": "045eaf98b5631f2e53efd48940f1847c91ea09ac3b9082717bc765fdd45f1d27",
+    "license": "Public domain",
+    "transformation_steps": [
+      "Extract all line coordinates unchanged",
+      "Split discontinuities >180 degrees",
+      "Runtime great-circle resample at max 2 degrees angular step"
+    ]
+  },
+  "transformation_steps": [
+    "daily scoped query",
+    "half-open interval filtering",
+    "deduplicate event ID by latest observed source timestamp",
+    "sort time/ID"
+  ],
+  "data_limitations": [
+    "initial observed versions only",
+    "not complete physical detection",
+    "not a political Indonesia boundary",
+    "no publication history reconstruction"
+  ],
+  "source_documentation_urls": [
+    "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php"
+  ]
+}

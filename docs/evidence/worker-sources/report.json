@@ -1,0 +1,120 @@
+{
+  "checked_at": "2026-12-15T04:08:16.461Z",
+  "client": "worker httpx (host process)",
+  "checks": [
+    {
+      "name": "all_hour",
+      "status": "verified",
+      "checked_at": "2026-12-15T04:08:17.184Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:00 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:00 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "source_generated_at": "2026-12-15T04:08:00.000Z",
+      "generated_age_seconds": 17.184678,
+      "count": 13,
+      "sha256": "792270c371dc86a6c8e42e4a718a798111701c3cc07557ff44c44c7d9f34fb6f",
+      "body": "all_hour.geojson",
+      "invalid_features": [],
+      "sample": {
+        "event_id": "ci41590344",
+        "longitude": -117.31284,
+        "latitude": 32.62733,
+        "depth_km": 15.48,
+        "magnitude": 2.04,
+        "magnitude_type": "ml",
+        "origin_at": "2026-12-15T04:03:17.750Z",
+        "source_updated_at": "2026-12-15T04:05:22.254Z",
+        "place": "14 km WSW of Coronado, CA",
+        "review_status": "automatic",
+        "event_type": "earthquake",
+        "is_deleted": false,
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590344",
+        "source_identifiers": {
+          "net": "ci",
+          "code": "41590344",
+          "ids": ",ci41590344,"
+        }
+      }
+    },
+    {
+      "name": "all_day",
+      "status": "verified",
+      "checked_at": "2026-12-15T04:08:17.414Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:07:30 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:07:30 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "source_generated_at": "2026-12-15T04:07:30.000Z",
+      "generated_age_seconds": 47.414853,
+      "count": 235,
+      "sha256": "2a9904add77c717b68f35509898308de6f144e326125135e620b328561fbae5f",
+      "body": "all_day.geojson",
+      "invalid_features": [],
+      "sample": {
+        "event_id": "ci41590344",
+        "longitude": -117.31284,
+        "latitude": 32.62733,
+        "depth_km": 15.48,
+        "magnitude": 2.04,
+        "magnitude_type": "ml",
+        "origin_at": "2026-12-15T04:03:17.750Z",
+        "source_updated_at": "2026-12-15T04:05:22.254Z",
+        "place": "14 km WSW of Coronado, CA",
+        "review_status": "automatic",
+        "event_type": "earthquake",
+        "is_deleted": false,
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590344",
+        "source_identifiers": {
+          "net": "ci",
+          "code": "41590344",
+          "ids": ",ci41590344,"
+        }
+      }
+    },
+    {
+      "name": "catalog",
+      "status": "verified",
+      "checked_at": "2026-12-15T04:08:17.794Z",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08T04%3A08%3A16.461Z&endtime=2026-12-15T04%3A08%3A16.461Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time&limit=3&nodata=204",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 04:08:16 GMT",
+        "last-modified": "Tue, 15 Dec 2026 04:08:16 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "source_generated_at": "2026-12-15T04:08:16.000Z",
+      "generated_age_seconds": 1.794604,
+      "count": 3,
+      "sha256": "185f6f000fd761801e0efb9d866a7c606dc84da264d704a3b80d3d9b04b475be",
+      "body": "catalog.geojson",
+      "invalid_features": [],
+      "sample": {
+        "event_id": "us7000u694",
+        "longitude": 125.3333,
+        "latitude": 5.4061,
+        "depth_km": 77.804,
+        "magnitude": 4.7,
+        "magnitude_type": "mb",
+        "origin_at": "2026-12-15T02:25:40.376Z",
+        "source_updated_at": "2026-12-15T02:44:54.040Z",
+        "place": "14 km W of Sarangani, Philippines",
+        "review_status": "reviewed",
+        "event_type": "earthquake",
+        "is_deleted": false,
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+        "source_identifiers": {
+          "net": "us",
+          "code": "7000u694",
+          "ids": ",us7000u694,"
+        }
+      }
+    }
+  ]
+}

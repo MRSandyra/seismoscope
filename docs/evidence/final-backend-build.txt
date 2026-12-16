@@ -1,0 +1,79 @@
+ Image seismoscope-backend:0.1.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 988B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 820B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 206B done
+#4 DONE 0.0s
+
+#5 [build 1/7] FROM docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 12.72kB done
+#6 DONE 0.0s
+
+#7 [build 2/7] RUN pip install --no-cache-dir uv==0.13.15
+#7 CACHED
+
+#8 [build 3/7] WORKDIR /app/backend
+#8 CACHED
+
+#9 [build 4/7] COPY backend/pyproject.toml backend/uv.lock ./
+#9 CACHED
+
+#10 [build 5/7] RUN uv sync --frozen --no-dev --no-install-project
+#10 CACHED
+
+#11 [build 6/7] COPY backend/ ./
+#11 DONE 0.1s
+
+#12 [build 7/7] RUN uv sync --frozen --no-dev
+#12 0.293    Building seismoscope @ file:///app/backend
+#12 1.017       Built seismoscope @ file:///app/backend
+#12 1.019 Prepared 1 package in 727ms
+#12 1.021 Installed 1 package in 1ms
+#12 1.021  + seismoscope==0.1.0 (from file:///app/backend)
+#12 DONE 1.1s
+
+#13 [stage-1 2/6] RUN groupadd -g 10001 app && useradd -u 10001 -g app -m app
+#13 CACHED
+
+#14 [stage-1 3/6] WORKDIR /app/backend
+#14 CACHED
+
+#15 [stage-1 4/6] COPY --from=build --chown=app:app /app/backend /app/backend
+#15 DONE 0.2s
+
+#16 [stage-1 5/6] COPY --chown=app:app data /app/data
+#16 DONE 0.1s
+
+#17 [stage-1 6/6] RUN mkdir /app/storage && chown app:app /app/storage
+#17 DONE 0.3s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 1.3s done
+#18 exporting manifest sha256:4fb2f65fed75ae387ec400792e8680616a3b1b06a45e1ad09ecc170e42a6e184 0.0s done
+#18 exporting config sha256:794a64746b98ba077cbc1f2187d816f5854e78c2430737d1d385213ce79e8e38 0.0s done
+#18 exporting attestation manifest sha256:a7c1c91172fde4ba81f03e75b854ebc5d4b8ab5ed9a362aef047217749e3a43d 0.0s done
+#18 exporting manifest list sha256:e860d7e5fd39be2fa2e8902501949eebcc4cd53ee7c6fab6c9901010f02f2693
+#18 exporting manifest list sha256:e860d7e5fd39be2fa2e8902501949eebcc4cd53ee7c6fab6c9901010f02f2693 0.0s done
+#18 naming to docker.io/library/seismoscope-backend:0.1.0 done
+#18 unpacking to docker.io/library/seismoscope-backend:0.1.0
+#18 unpacking to docker.io/library/seismoscope-backend:0.1.0 0.4s done
+#18 DONE 1.9s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.0s
+ Image seismoscope-backend:0.1.0 Built 

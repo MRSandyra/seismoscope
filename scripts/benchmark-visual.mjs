@@ -1,0 +1,24 @@
+import {chromium} from '../frontend/node_modules/playwright-core/index.mjs';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+const browser=await chromium.launch({headless:true,args:['--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader','--enable-precise-memory-info']});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+const view=process.env.VISUAL_VIEW==='depth'?'depth':'globe';
+await page.addInitScript(()=>{const draw=WebGL2RenderingContext.prototype.drawElementsInstanced;WebGL2RenderingContext.prototype.drawElementsInstanced=function(...args){const b=window.__bench;if(b?.recording){const now=performance.now();if(b.lastRender)b.renderFrames.push(now-b.lastRender);b.lastRender=now;}return draw.apply(this,args);};window.__gpu={created:0,deleted:0};for(const name of ['createBuffer','deleteBuffer']){const original=WebGL2RenderingContext.prototype[name];WebGL2RenderingContext.prototype[name]=function(...args){window.__gpu[name==='createBuffer'?'created':'deleted']++;return original.apply(this,args);};}});
+const original=await fetch('http://127.0.0.1:8080/api/v1/config').then(r=>r.json());
+const templateSet=await fetch(`http://127.0.0.1:8080/api/v1/events?start=${original.capture_start}&end=${original.capture_end}`).then(r=>r.json());
+const start=Date.parse('2026-01-01T00:00:00Z'),end=start+30*864e5;
+const synthetic={...templateSet,snapshot_id:'synthetic-5000-visual-benchmark',count:5000,query:{...templateSet.query,start:new Date(start).toISOString(),end:new Date(end).toISOString()},events:Array.from({length:5000},(_,i)=>({...templateSet.events[0],event_id:`synthetic-visual-${i}`,version_id:i+1,longitude:105+(i%1000)/1000*10,latitude:-6-(i%1000)/1000*4,depth_km:i%700,magnitude:3.5+(i%40)/10,place:'SYNTHETIC BENCHMARK ONLY',origin_at:new Date(start+(i+1)/5001*(end-start)).toISOString()}))};
+await page.route('**/api/v1/events?**',route=>route.fulfill({json:synthetic}));
+await page.goto('http://127.0.0.1:8080/?view='+view);await page.locator('.visual-toolbar').waitFor();await page.waitForFunction(()=>window.__gpu?.created>=10);
+await page.evaluate(()=>{window.__bench={frames:[],renderFrames:[],recording:true,longTasks:[],before:performance.memory?.usedJSHeapSize,gpuBefore:{...window.__gpu}};new PerformanceObserver(list=>window.__bench.longTasks.push(...list.getEntries().map(x=>x.duration))).observe({type:'longtask',buffered:true});let last=performance.now();function frame(now){window.__bench.frames.push(now-last);last=now;window.__bench.raf=requestAnimationFrame(frame);}window.__bench.raf=requestAnimationFrame(frame);});
+await page.locator('.replay-controls select').selectOption('24');await page.getByRole('button',{name:'Putar',exact:true}).click();
+await new Promise(r=>setTimeout(r,30000));
+const report=await page.evaluate(()=>{cancelAnimationFrame(window.__bench.raf);window.__bench.recording=false;const canvas=document.querySelector('canvas'),gl=canvas?.getContext('webgl2'),debug=gl?.getExtension('WEBGL_debug_renderer_info');return {...window.__bench,after:performance.memory?.usedJSHeapSize,gpuAfter:{...window.__gpu},renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):gl?.getParameter(gl.RENDERER),visible:document.querySelector('.visual-toolbar')?.textContent};});
+await page.getByRole('button',{name:'Jeda',exact:true}).click().catch(()=>{});
+for(let i=0;i<5;i++){await page.getByRole('slider',{name:'Waktu replay'}).fill(String(start));await page.getByRole('slider',{name:'Waktu replay'}).fill(String(end));}
+report.gpuAfterFiveReplays=await page.evaluate(()=>({...window.__gpu}));
+if(process.platform==='win32'){const output=execFileSync('powershell.exe',['-NoProfile','-Command',"Get-Process -Name chrome-headless-shell -ErrorAction SilentlyContinue | Where-Object { $_.Path.StartsWith($env:SEISMO_BROWSER_ROOT) } | Select-Object Id,WorkingSet64,PeakWorkingSet64 | ConvertTo-Json"],{encoding:'utf8',env:{...process.env,SEISMO_BROWSER_ROOT:path.resolve('.tools/browsers')}});report.browserProcesses=JSON.parse(output||'[]');if(!Array.isArray(report.browserProcesses))report.browserProcesses=[report.browserProcesses];report.sum_process_peak_rss_bytes=report.browserProcesses.reduce((s,p)=>s+p.PeakWorkingSet64,0);}
+const values=report.renderFrames.filter(x=>x>0).sort((a,b)=>a-b);report.median_fps=1000/values[Math.floor(values.length/2)];report.target_fps=30;report.target_met=report.median_fps>=30;report.duration_seconds=30;report.event_count=5000;report.view=view;report.dataset='SYNTHETIC route fixture; production DB unchanged';report.browser=await browser.version();report.resolution='1440x900';report.checked_at=new Date().toISOString();
+await fs.writeFile(`docs/evidence/benchmark-visual-${view}.json`,JSON.stringify(report,null,2));console.log(JSON.stringify({...report,frames:undefined,renderFrames:undefined,longTasks:report.longTasks.length}));await browser.close();

@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-15T07:27:08.478Z",
+  "services": [
+    {
+      "port": 8080,
+      "ready": 200,
+      "status": "snapshot",
+      "event_count": 20,
+      "source_generated_at": "2026-12-15T04:08:21Z"
+    },
+    {
+      "port": 8081,
+      "ready": 200,
+      "status": "fresh",
+      "event_count": 127,
+      "source_generated_at": "2026-12-15T07:26:30Z"
+    }
+  ]
+}

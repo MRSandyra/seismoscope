@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "dataset_id": "demo-v1",
+  "title": "Indonesia dan sekitarnya",
+  "provider": "USGS",
+  "capture_start": "2026-12-14T05:19:06.000Z",
+  "capture_end": "2026-12-15T05:19:06.000Z",
+  "snapshot_at": "2026-12-15T05:19:08.101Z",
+  "fetched_at": "2026-12-15T05:19:08.101Z",
+  "source_generated_at": [
+    "2026-12-15T05:19:06.000Z"
+  ],
+  "bbox": [
+    94,
+    -12,
+    142,
+    7
+  ],
+  "acquisition_min_magnitude": 3.5,
+  "event_count": 2,
+  "requests": [
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-14T05%3A19%3A06.000Z&endtime=2026-12-15T05%3A19%3A06.000Z&minlatitude=-12&maxlatitude=7&minlongitude=94&maxlongitude=142&minmagnitude=3.5&eventtype=earthquake&orderby=time-asc&limit=1000&nodata=204&includedeleted=true",
+      "http_status": 200,
+      "headers": {
+        "date": "Tue, 15 Dec 2026 05:19:06 GMT",
+        "last-modified": "Tue, 15 Dec 2026 05:19:06 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "312bced5f7e88d62ede1961c9e47e5ce5737bc06e2ecdb3907776462257b7060",
+      "body": "capture/312bced5f7e88d62ede1961c9e47e5ce5737bc06e2ecdb3907776462257b7060.geojson",
+      "fetched_at": "2026-12-15T05:19:08.100Z"
+    }
+  ],
+  "file_hashes": {
+    "events.geojson": "08ac4d16e744e5ecca6be6e57f015c4cfbbf2137bef30e6f97d8a565bac61bcf",
+    "source-status.json": "3b4dc6a339786122cf4527c832b0832de8e7c2322e1e7599dd1d6c68963755e7"
+  },
+  "reference_coastline": {
+    "name": "Natural Earth 1:110m coastline",
+    "source_page": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-coastline/",
+    "source_repository": "https://github.com/nvkelso/natural-earth-vector",
+    "url": "https://api.github.com/repos/nvkelso/natural-earth-vector/git/blobs/0dde16b6687ab562b2ca8864bb1b8828b4093c99",
+    "git_blob": "0dde16b6687ab562b2ca8864bb1b8828b4093c99",
+    "tree_commit": "ca96624a56bd078437bca8184e78163e5039ad19",
+    "version": "4.1.0",
+    "fetched_at": "2026-12-15T04:09:35.539Z",
+    "license": "Public domain",
+    "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "original_sha256": "851f581ff5ffb844deed8ae1a9ce22e3c4bb3d74fa342cadb5d8e39b41ae7c3c",
+    "output_sha256": "045eaf98b5631f2e53efd48940f1847c91ea09ac3b9082717bc765fdd45f1d27",
+    "transform": [
+      "Extract all line coordinates unchanged",
+      "Split discontinuities >180 degrees",
+      "Runtime great-circle resample at max 2 degrees angular step"
+    ],
+    "note": "Official dataset page malformed download link; official linked repository used instead"
+  },
+  "transformation_steps": [
+    "daily scoped query",
+    "half-open interval filtering",
+    "deduplicate event ID by latest observed source timestamp",
+    "sort time/ID"
+  ],
+  "data_limitations": [
+    "initial observed versions only",
+    "not complete physical detection",
+    "not a political Indonesia boundary",
+    "no publication history reconstruction"
+  ],
+  "source_documentation_urls": [
+    "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php"
+  ]
+}

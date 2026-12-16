@@ -1,0 +1,811 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1797307702790,
+    "status": 200,
+    "count": 20,
+    "title": "USGS real frozen capture"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "162 km NE of Lospalos, Timor Leste",
+        "time": 1796709357365,
+        "updated": 1797244456040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugxw&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000ugxw",
+        "ids": ",us6000ugxw,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 76,
+        "dmin": 6.083,
+        "rms": 0.89,
+        "gap": 68,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 162 km NE of Lospalos, Timor Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0758,
+          -7.5215,
+          140.685
+        ]
+      },
+      "id": "us6000ugxw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "82 km SE of Gorontalo, Indonesia",
+        "time": 1796760609559,
+        "updated": 1796762937040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uh1e&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000uh1e",
+        "ids": ",us6000uh1e,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 119,
+        "dmin": 6.364,
+        "rms": 0.92,
+        "gap": 42,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 82 km SE of Gorontalo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.6372,
+          0.0628,
+          159.498
+        ]
+      },
+      "id": "us6000uh1e"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "154 km WSW of Tual, Indonesia",
+        "time": 1796810095331,
+        "updated": 1796813397040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uh70&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000uh70",
+        "ids": ",us6000uh70,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 18,
+        "dmin": 6.736,
+        "rms": 0.44,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 154 km WSW of Tual, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.4254,
+          -6.0713,
+          35
+        ]
+      },
+      "id": "us6000uh70"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "268 km SSE of Tabiauan, Philippines",
+        "time": 1796814438213,
+        "updated": 1796815109040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uh77&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "6000uh77",
+        "ids": ",us6000uh77,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 69,
+        "dmin": 4.179,
+        "rms": 0.68,
+        "gap": 73,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.3 - 268 km SSE of Tabiauan, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9091,
+          3.8238,
+          544.101
+        ]
+      },
+      "id": "us6000uh77"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "133 km SW of Bandar Lampung, Indonesia",
+        "time": 1796817792739,
+        "updated": 1796823228040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uh7f&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000uh7f",
+        "ids": ",us6000uh7f,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 43,
+        "dmin": 4.206,
+        "rms": 0.52,
+        "gap": 95,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 133 km SW of Bandar Lampung, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5226,
+          -6.3793,
+          38.138
+        ]
+      },
+      "id": "us6000uh7f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "61 km SSW of Trenggalek, Indonesia",
+        "time": 1796839283179,
+        "updated": 1796840537040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhb3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000uhb3",
+        "ids": ",us6000uhb3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 91,
+        "dmin": 6.019,
+        "rms": 0.71,
+        "gap": 66,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 61 km SSW of Trenggalek, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4983,
+          -8.5909,
+          64.449
+        ]
+      },
+      "id": "us6000uhb3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "Pulau Pulau Tanimbar, Indonesia",
+        "time": 1796919733584,
+        "updated": 1797000313855,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhhj&format=geojson",
+        "felt": 1,
+        "cdi": 1,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "6000uhhj",
+        "ids": ",us6000uhhj,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 48,
+        "dmin": 4.927,
+        "rms": 0.91,
+        "gap": 123,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - Pulau Pulau Tanimbar, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.2902,
+          -7.9559,
+          10
+        ]
+      },
+      "id": "us6000uhhj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "120 km SSE of Sarangani, Philippines",
+        "time": 1797006295582,
+        "updated": 1797007267040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5m4&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u5m4",
+        "ids": ",us7000u5m4,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 92,
+        "dmin": 2.69,
+        "rms": 1.11,
+        "gap": 55,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 120 km SSE of Sarangani, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.8271,
+          4.3731,
+          88.826
+        ]
+      },
+      "id": "us7000u5m4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "178 km NW of Tobelo, Indonesia",
+        "time": 1797038431651,
+        "updated": 1797039503040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5s0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5s0",
+        "ids": ",us7000u5s0,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 14.534,
+        "rms": 0.91,
+        "gap": 103,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 178 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7571,
+          2.7403,
+          35
+        ]
+      },
+      "id": "us7000u5s0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "247 km SSW of Cilacap, Indonesia",
+        "time": 1797045935187,
+        "updated": 1797047020040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5sj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u5sj",
+        "ids": ",us7000u5sj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 2.355,
+        "rms": 1.18,
+        "gap": 60,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 247 km SSW of Cilacap, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9608,
+          -9.706,
+          10
+        ]
+      },
+      "id": "us7000u5sj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "179 km NW of Tobelo, Indonesia",
+        "time": 1797063456287,
+        "updated": 1797069630040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5tm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u5tm",
+        "ids": ",us7000u5tm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 49,
+        "dmin": 4.479,
+        "rms": 0.65,
+        "gap": 103,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 179 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7187,
+          2.7082,
+          46.577
+        ]
+      },
+      "id": "us7000u5tm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "12 km ESE of Bukid, Philippines",
+        "time": 1797067667617,
+        "updated": 1797068565040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5u2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u5u2",
+        "ids": ",us7000u5u2,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 74,
+        "dmin": 1.546,
+        "rms": 0.82,
+        "gap": 49,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 12 km ESE of Bukid, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4989,
+          5.5154,
+          207.319
+        ]
+      },
+      "id": "us7000u5u2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "199 km NW of Tobelo, Indonesia",
+        "time": 1797074440920,
+        "updated": 1797161137945,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ua&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000u5ua",
+        "ids": ",us7000u5ua,",
+        "sources": ",us,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 86,
+        "dmin": 4.351,
+        "rms": 0.8,
+        "gap": 69,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.4 - 199 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.5693,
+          2.803,
+          51.345
+        ]
+      },
+      "id": "us7000u5ua"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "173 km N of Lospalos, Timor Leste",
+        "time": 1797092183748,
+        "updated": 1797102877040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vq&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5vq",
+        "ids": ",us7000u5vq,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 117,
+        "dmin": 7.15,
+        "rms": 0.54,
+        "gap": 33,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 173 km N of Lospalos, Timor Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.96,
+          -6.9536,
+          388.992
+        ]
+      },
+      "id": "us7000u5vq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "268 km NW of Abepura, Indonesia",
+        "time": 1797104327454,
+        "updated": 1797109985040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5wd&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5wd",
+        "ids": ",us7000u5wd,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 40,
+        "dmin": 11.751,
+        "rms": 0.62,
+        "gap": 112,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 268 km NW of Abepura, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.6842,
+          -1.1657,
+          10
+        ]
+      },
+      "id": "us7000u5wd"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "83 km SSE of Amahai, Indonesia",
+        "time": 1797141998071,
+        "updated": 1797143798040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5yi&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5yi",
+        "ids": ",us7000u5yi,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 42,
+        "dmin": 8.941,
+        "rms": 0.58,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 83 km SSE of Amahai, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.1467,
+          -4.0636,
+          115.297
+        ]
+      },
+      "id": "us7000u5yi"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "253 km NNE of Lospalos, Timor Leste",
+        "time": 1797167186617,
+        "updated": 1797168112040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u60h&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u60h",
+        "ids": ",us7000u60h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 6.901,
+        "rms": 0.68,
+        "gap": 138,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 253 km NNE of Lospalos, Timor Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.169,
+          -6.5506,
+          304.53
+        ]
+      },
+      "id": "us7000u60h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "50 km ENE of Maumere, Indonesia",
+        "time": 1797210272452,
+        "updated": 1797214035040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u62h&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u62h",
+        "ids": ",us7000u62h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 4.41,
+        "rms": 1.15,
+        "gap": 123,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 50 km ENE of Maumere, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.619,
+          -8.4027,
+          180.084
+        ]
+      },
+      "id": "us7000u62h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "31 km NNW of Bima, Indonesia",
+        "time": 1797246405530,
+        "updated": 1797247573040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u642&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u642",
+        "ids": ",us7000u642,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 25,
+        "dmin": 3.377,
+        "rms": 0.76,
+        "gap": 121,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 31 km NNW of Bima, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5908,
+          -8.2103,
+          10
+        ]
+      },
+      "id": "us7000u642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "14 km W of Sarangani, Philippines",
+        "time": 1797301540376,
+        "updated": 1797302694040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u694&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u694",
+        "ids": ",us7000u694,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 44,
+        "dmin": 1.671,
+        "rms": 1.03,
+        "gap": 128,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 14 km W of Sarangani, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.3333,
+          5.4061,
+          77.804
+        ]
+      },
+      "id": "us7000u694"
+    }
+  ]
+}

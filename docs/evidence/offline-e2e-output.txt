@@ -1,0 +1,14 @@
+
+Running 7 tests using 1 worker
+
+(node:10980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 frontend\tests\e2e\app.spec.ts:10:1 › real demo, selection, observed history, replay and offline network (1.7s)
+  ok 2 frontend\tests\e2e\app.spec.ts:74:1 › filters survive reload, empty and invalid URL recovery (436ms)
+  ok 3 frontend\tests\e2e\app.spec.ts:96:1 › fallback, 390px, keyboard and reduced motion (710ms)
+  ok 4 frontend\tests\e2e\app.spec.ts:124:1 › 1280px layout and simulated stale transport state (391ms)
+  ok 5 frontend\tests\e2e\map.spec.ts:2:1 › transect endpoint picking accounts for SVG letterboxing (295ms)
+  ok 6 frontend\tests\e2e\pagination.spec.ts:2:1 › synthetic pagination clamps when replay shrinks below one page (320ms)
+  ok 7 frontend\tests\e2e\selection.spec.ts:4:1 › globe picking and SVG depth selection use the same event identity (552ms)
+
+  7 passed (5.1s)

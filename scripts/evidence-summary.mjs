@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import os from 'node:os';
+const load=async p=>JSON.parse(await fs.readFile(p,'utf8'));
+const smoke=await load('docs/evidence/live-smoke.json');
+const logs=(await fs.readFile('docs/evidence/live-worker.jsonl','utf8')).trim().split('\n').flatMap(l=>{try{return[JSON.parse(l)];}catch{return[];}});
+const feeds=logs.filter(x=>x.event==='feed_ingest');
+const bytes=s=>{const m=s.match(/([\d.]+)([KMGT]?i?B)/i);if(!m)return 0;const v=+m[1],u=m[2];return v*({B:1,kB:1e3,MB:1e6,GB:1e9,KiB:1024,MiB:1024**2,GiB:1024**3}[u]??1);};
+const peak=Math.max(...smoke.samples.map(s=>(s.resources??[]).reduce((sum,r)=>sum+bytes(r.MemUsage?.split('/')[0]??''),0)));
+const api=await load('docs/evidence/benchmark-api.json'),globe=await load('docs/evidence/benchmark-visual-globe.json'),depth=await load('docs/evidence/benchmark-visual-depth.json');
+const report={checked_at:new Date().toISOString(),host:{cpu:os.cpus()[0].model,ram_bytes:os.totalmem(),node:process.version,platform:os.platform()},smoke:{duration_seconds:smoke.elapsed_seconds,samples:smoke.samples.length,feed_cycles_total_logs:feeds.length,feed_cycles_within_window:feeds.filter(x=>Date.parse(x.timestamp)>=Date.parse(smoke.started_at)&&Date.parse(x.timestamp)<=Date.parse(smoke.finished_at)).length,generated_times:feeds.map(x=>x.source_generated_at),peak_sampled_container_memory_bytes:peak,final_count:smoke.samples.at(-1).status.event_count},api:{p95_ms:api.p95_ms,target_met:api.target_met},globe:{median_fps:globe.median_fps,long_tasks:globe.longTasks.length,gpu_before:globe.gpuBefore,gpu_after:globe.gpuAfter,heap_before:globe.before,heap_after:globe.after},depth:{median_fps:depth.median_fps,long_tasks:depth.longTasks.length,gpu_before:depth.gpuBefore,gpu_after:depth.gpuAfter,heap_before:depth.before,heap_after:depth.after},limitations:['Sampled container memory is not whole-host memory or unobserved instantaneous bootstrap/build peak','Renderer is SwiftShader software, not user GPU','Visual FPS comes from actual instanced draw call intervals, not browser RAF alone','API benchmark uses host Python API plus container PostGIS; container startup/build measured separately']};
+report.bootstrap=await load('docs/evidence/bootstrap-memory.json');
+const buildText=await fs.readFile('docs/evidence/build-memory.txt','utf8');
+report.build_max_process_rss_bytes=Number(buildText.match(/Maximum resident set size \(kbytes\):\s*(\d+)/)?.[1]??0)*1024;
+report.globe.browser_process_peak_rss_bytes=globe.sum_process_peak_rss_bytes;
+report.depth.browser_process_peak_rss_bytes=depth.sum_process_peak_rss_bytes;
+report.limitations[0]='Container cgroup peaks, browser process peaks and build RSS are scoped measurements; not the entire host or every future dataset';
+await fs.writeFile('docs/evidence/summary.json',JSON.stringify(report,null,2));console.log(report);

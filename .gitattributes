@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.geojson binary
+*.png -text
+*.dump -text
+docs/evidence/*.html -text
+data/demo/source-status.json binary
+docs/evidence/** -text

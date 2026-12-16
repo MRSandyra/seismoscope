@@ -1,0 +1,9 @@
+data/demo/events.geojson: text: unset
+data/demo/events.geojson: eol: lf
+data/demo/events.geojson: diff: unset
+data/demo/source-status.json: text: unset
+data/demo/source-status.json: eol: lf
+data/demo/source-status.json: diff: unset
+data/demo/manifest.json: text: auto
+data/demo/manifest.json: eol: lf
+data/demo/manifest.json: diff: unspecified

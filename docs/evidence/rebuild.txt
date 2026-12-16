@@ -1,0 +1,265 @@
+ Image seismoscope-web:0.1.0 Building 
+ Image seismoscope-backend:0.1.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.51kB done
+#1 DONE 0.0s
+
+#2 [web internal] load build definition from Dockerfile
+#2 transferring dockerfile: 482B done
+#2 DONE 0.0s
+
+#3 [api internal] load build definition from Dockerfile
+#3 transferring dockerfile: 820B done
+#3 DONE 0.1s
+
+#4 [web internal] load metadata for docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#4 DONE 0.1s
+
+#5 [api internal] load metadata for docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 DONE 0.1s
+
+#6 [web internal] load metadata for docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#6 DONE 0.1s
+
+#7 [api internal] load .dockerignore
+#7 transferring context: 206B done
+#7 DONE 0.0s
+
+#8 [web internal] load build context
+#8 DONE 0.0s
+
+#9 [api internal] load build context
+#9 DONE 0.0s
+
+#10 [web stage-1 1/3] FROM docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#10 resolve docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce 0.1s done
+#10 DONE 0.1s
+
+#11 [api build 1/7] FROM docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#11 resolve docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#11 resolve docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#11 CACHED
+
+#12 [web build 1/6] FROM docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#12 resolve docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 0.1s done
+#12 DONE 0.1s
+
+#10 [web stage-1 1/3] FROM docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#10 CACHED
+
+#13 [web build 2/6] WORKDIR /app
+#13 CACHED
+
+#8 [web internal] load build context
+#8 transferring context: 374.37kB 0.0s done
+#8 DONE 0.1s
+
+#14 [web build 3/6] COPY frontend/package*.json ./
+#14 DONE 0.2s
+
+#9 [api internal] load build context
+#9 transferring context: 216.40kB 0.0s done
+#9 DONE 0.1s
+
+#15 [web stage-1 2/3] COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf
+#15 DONE 0.1s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#17 [api stage-1 2/6] RUN groupadd -g 10001 app && useradd -u 10001 -g app -m app
+#17 DONE 0.7s
+
+#18 [api stage-1 3/6] WORKDIR /app/backend
+#18 DONE 0.1s
+
+#19 [api build 2/7] RUN pip install --no-cache-dir uv==0.13.15
+#19 2.202 Collecting uv==0.13.15
+#19 2.497   Downloading uv-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+#19 2.548 Downloading uv-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (18.2 MB)
+#19 4.023    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 13.0 MB/s eta 0:00:00
+#19 4.054 Installing collected packages: uv
+#19 4.351 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#19 4.351 Successfully installed uv-0.13.15
+#19 4.530 
+#19 4.530 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#19 4.530 [notice] To update, run: pip install --upgrade pip
+#19 DONE 4.8s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#20 [api build 3/7] WORKDIR /app/backend
+#20 DONE 0.1s
+
+#21 [api build 4/7] COPY backend/pyproject.toml backend/uv.lock ./
+#21 DONE 0.1s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#22 [api build 5/7] RUN uv sync --frozen --no-dev --no-install-project
+#22 0.393 Using CPython 3.12.16 interpreter at: /usr/local/bin/python3
+#22 0.393 Creating virtual environment at: .venv
+#22 0.616 Downloading psycopg-binary (3.7MiB)
+#22 0.616 Downloading sqlalchemy (4.5MiB)
+#22 0.618 Downloading pygments (1.2MiB)
+#22 0.619 Downloading pydantic-core (2.2MiB)
+#22 0.912  Downloaded pygments
+#22 1.053  Downloaded pydantic-core
+#22 1.193  Downloaded psycopg-binary
+#22 1.206  Downloaded sqlalchemy
+#22 1.206 Prepared 32 packages in 810ms
+#22 1.236 Installed 32 packages in 29ms
+#22 1.236  + alembic==1.20.1
+#22 1.236  + annotated-doc==0.0.7
+#22 1.236  + annotated-types==0.8.0
+#22 1.236  + anyio==4.16.0
+#22 1.236  + certifi==2026.11.20
+#22 1.236  + click==8.5.1
+#22 1.236  + fastapi==0.168.1
+#22 1.236  + h11==0.16.0
+#22 1.236  + httpcore==1.0.9
+#22 1.236  + httpx==0.29.0
+#22 1.236  + idna==3.22
+#22 1.236  + mako==1.4.3
+#22 1.236  + markdown-it-py==4.3.0
+#22 1.236  + markupsafe==3.0.4
+#22 1.236  + mdurl==0.1.2
+#22 1.236  + opentelemetry-api==1.46.1
+#22 1.236  + psycopg==3.3.10
+#22 1.236  + psycopg-binary==3.3.10
+#22 1.236  + pydantic==2.14.4
+#22 1.236  + pydantic-core==2.50.5
+#22 1.236  + pydantic-settings==2.16.4
+#22 1.236  + pygments==2.21.0
+#22 1.237  + python-dotenv==1.2.4
+#22 1.237  + rich==15.0.0
+#22 1.237  + shellingham==1.5.4
+#22 1.237  + sqlalchemy==2.1.10
+#22 1.237  + starlette==1.10.0
+#22 1.237  + structlog==26.1.0
+#22 1.237  + typer==0.29.3
+#22 1.237  + typing-extensions==4.16.0
+#22 1.237  + typing-inspection==0.4.5
+#22 1.237  + uvicorn==0.57.0
+#22 DONE 1.3s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#23 [api build 6/7] COPY backend/ ./
+#23 DONE 0.1s
+
+#24 [api build 7/7] RUN uv sync --frozen --no-dev
+#24 0.376    Building seismoscope @ file:///app/backend
+#24 1.280       Built seismoscope @ file:///app/backend
+#24 1.284 Prepared 1 package in 909ms
+#24 1.286 Installed 1 package in 1ms
+#24 1.286  + seismoscope==0.1.0 (from file:///app/backend)
+#24 DONE 1.4s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#25 [api stage-1 4/6] COPY --from=build --chown=app:app /app/backend /app/backend
+#25 DONE 0.4s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#26 [api stage-1 5/6] COPY --chown=app:app data /app/data
+#26 DONE 0.2s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#27 [api stage-1 6/6] RUN mkdir /app/storage && chown app:app /app/storage
+#27 DONE 0.4s
+
+#16 [web build 4/6] RUN npm ci
+#16 ...
+
+#28 [api] exporting to image
+#28 exporting layers
+#28 exporting layers 1.9s done
+#28 exporting manifest sha256:0d20711824b72a47b683b7a5f19dd9d48950767a2b41b51ea5278d5f281f4885 0.0s done
+#28 exporting config sha256:71325be7bb2cad955c7702eca44b7b48f6761bd51e7bcdbcca973aa5910f7daa 0.0s done
+#28 exporting attestation manifest sha256:8d080eafa6bea97a052d607c1ca576f0485e6604c19b7142c3d13b0bcab840c0
+#28 exporting attestation manifest sha256:8d080eafa6bea97a052d607c1ca576f0485e6604c19b7142c3d13b0bcab840c0 0.0s done
+#28 exporting manifest list sha256:28f809d9693a8dbc2edd9592e140d6eb3161dbde5efd4b2f0e3c59e45a98e56f 0.0s done
+#28 naming to docker.io/library/seismoscope-backend:0.1.0 done
+#28 unpacking to docker.io/library/seismoscope-backend:0.1.0
+#28 ...
+
+#16 [web build 4/6] RUN npm ci
+#16 11.15 
+#16 11.15 added 309 packages, and audited 310 packages in 11s
+#16 11.15 
+#16 11.15 68 packages are looking for funding
+#16 11.15   run `npm fund` for details
+#16 11.15 
+#16 11.15 found 0 vulnerabilities
+#16 11.15 npm notice
+#16 11.15 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#16 11.15 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#16 11.15 npm notice To update run: npm install -g npm@12.2.3
+#16 11.15 npm notice
+#16 DONE 11.3s
+
+#29 [web build 5/6] COPY frontend/ ./
+#29 DONE 0.3s
+
+#28 [api] exporting to image
+#28 unpacking to docker.io/library/seismoscope-backend:0.1.0 0.7s done
+#28 DONE 2.8s
+
+#30 [web build 6/6] RUN npm run build
+#30 ...
+
+#31 [api] resolving provenance for metadata file
+#31 DONE 0.0s
+
+#30 [web build 6/6] RUN npm run build
+#30 0.548 
+#30 0.548 > seismoscope-web@0.1.0 build
+#30 0.548 > tsc --noEmit && vite build
+#30 0.548 
+#30 4.721 vite v8.4.3 building client environment for production...
+#30 4.754 transforming...
+#30 4.921 ✓ 620 modules transformed.
+#30 5.015 rendering chunks...
+#30 5.152 computing gzip size...
+#30 5.163 dist/index.html                             0.57 kB │ gzip:   0.35 kB
+#30 5.163 dist/assets/index-B3W5Yp6D.css             10.17 kB │ gzip:   2.86 kB
+#30 5.163 dist/assets/rolldown-runtime-BLXQ4ufn.js    0.77 kB │ gzip:   0.44 kB
+#30 5.163 dist/assets/index-BqP4sGG8.js             269.42 kB │ gzip:  83.52 kB
+#30 5.163 dist/assets/three-DH6XlXZ-.js             944.65 kB │ gzip: 250.99 kB
+#30 5.163 
+#30 5.164 [plugin builtin:vite-reporter] 
+#30 5.164 (!) Some chunks are larger than 500 kB after minification. Consider:
+#30 5.164 - Using dynamic import() to code-split the application
+#30 5.164 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+#30 5.164 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#30 5.167 ✓ built in 445ms
+#30 DONE 5.2s
+
+#32 [web stage-1 3/3] COPY --from=build /app/dist /usr/share/nginx/html
+#32 DONE 0.1s
+
+#33 [web] exporting to image
+#33 exporting layers
+#33 exporting layers 0.3s done
+#33 exporting manifest sha256:0031d5423fcda20d54418307a91ac841ab3744dcc229d53b4fd2ff1cf94bcc0c 0.0s done
+#33 exporting config sha256:2ac3e4c2dbdefb80fb93f49e89e3eee2c920d28191ac14ab273a7b7cf3761d0b 0.0s done
+#33 exporting attestation manifest sha256:e3231c73cc5038a983dddebb4b4bdc4ac20daeb0373cebfffb7fb3c2c8714d89
+#33 exporting attestation manifest sha256:e3231c73cc5038a983dddebb4b4bdc4ac20daeb0373cebfffb7fb3c2c8714d89 0.0s done
+#33 exporting manifest list sha256:992e439a3cfcd5543ff7cdd025f0cce3b400cb8d869e5f5b14bf5d1bdc9505b0 0.0s done
+#33 naming to docker.io/library/seismoscope-web:0.1.0 done
+#33 unpacking to docker.io/library/seismoscope-web:0.1.0 0.1s done
+#33 DONE 0.7s
+
+#34 [web] resolving provenance for metadata file
+#34 DONE 0.1s
+ Image seismoscope-backend:0.1.0 Built 
+ Image seismoscope-web:0.1.0 Built 

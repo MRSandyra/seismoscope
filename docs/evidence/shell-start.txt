@@ -1,0 +1,166 @@
+ Image seismoscope-web:0.1.0 Building 
+ Image seismoscope-backend:0.1.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.44kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 820B done
+#2 DONE 0.0s
+
+#3 [web internal] load build definition from Dockerfile
+#3 transferring dockerfile: 482B done
+#3 DONE 0.0s
+
+#4 [api internal] load metadata for docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 DONE 0.1s
+
+#5 [web internal] load metadata for docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#5 ...
+
+#6 [web internal] load metadata for docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#6 DONE 0.1s
+
+#7 [api internal] load .dockerignore
+#7 transferring context: 206B done
+#7 DONE 0.0s
+
+#8 [api build 1/7] FROM docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#8 resolve docker.io/library/python:3.12.16-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#8 DONE 0.0s
+
+#9 [api internal] load build context
+#9 transferring context: 222.49kB 0.0s done
+#9 DONE 0.0s
+
+#10 [api stage-1 3/6] WORKDIR /app/backend
+#10 CACHED
+
+#11 [api build 3/7] WORKDIR /app/backend
+#11 CACHED
+
+#12 [api build 5/7] RUN uv sync --frozen --no-dev --no-install-project
+#12 CACHED
+
+#13 [api build 2/7] RUN pip install --no-cache-dir uv==0.13.15
+#13 CACHED
+
+#14 [api build 4/7] COPY backend/pyproject.toml backend/uv.lock ./
+#14 CACHED
+
+#15 [api stage-1 5/6] COPY --chown=app:app data /app/data
+#15 CACHED
+
+#16 [api build 7/7] RUN uv sync --frozen --no-dev
+#16 CACHED
+
+#17 [api stage-1 2/6] RUN groupadd -g 10001 app && useradd -u 10001 -g app -m app
+#17 CACHED
+
+#18 [api build 6/7] COPY backend/ ./
+#18 CACHED
+
+#19 [api stage-1 4/6] COPY --from=build --chown=app:app /app/backend /app/backend
+#19 CACHED
+
+#20 [api stage-1 6/6] RUN mkdir /app/storage && chown app:app /app/storage
+#20 CACHED
+
+#21 [api] exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:7ddccaf45e9042e2fb273977c9e03d8b50e87f6e7420890c381f40e22fdc609c done
+#21 exporting config sha256:1f15f63f00a9a360e76fb70893c025fbad4ef04f81c4de5a0d99e6f7ecd2ade9 done
+#21 exporting attestation manifest sha256:9effacc8569ebbcffad35d839fa78b9bf921a24a8ee07dc06f6e1cf816f9ce61 0.0s done
+#21 exporting manifest list sha256:68f778cb271ffdcb6159fe06477fc3a9ba685a8701cc7f30afaac4f3926b92e7
+#21 exporting manifest list sha256:68f778cb271ffdcb6159fe06477fc3a9ba685a8701cc7f30afaac4f3926b92e7 0.0s done
+#21 naming to docker.io/library/seismoscope-backend:0.1.0 done
+#21 unpacking to docker.io/library/seismoscope-backend:0.1.0 0.0s done
+#21 DONE 0.2s
+
+#5 [web internal] load metadata for docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#5 ...
+
+#22 [api] resolving provenance for metadata file
+#22 DONE 0.0s
+
+#5 [web internal] load metadata for docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#5 DONE 1.7s
+
+#7 [web internal] load .dockerignore
+#7 CACHED
+
+#23 [web stage-1 1/3] FROM docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+#23 resolve docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce 0.1s done
+#23 DONE 0.1s
+
+#24 [web build 1/6] FROM docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#24 resolve docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 0.1s done
+#24 DONE 0.1s
+
+#25 [web internal] load build context
+#25 transferring context: 392.09kB 0.0s done
+#25 DONE 0.1s
+
+#26 [web build 3/6] COPY frontend/package*.json ./
+#26 CACHED
+
+#27 [web build 4/6] RUN npm ci
+#27 CACHED
+
+#28 [web build 5/6] COPY frontend/ ./
+#28 CACHED
+
+#29 [web build 2/6] WORKDIR /app
+#29 CACHED
+
+#30 [web build 6/6] RUN npm run build
+#30 CACHED
+
+#31 [web stage-1 2/3] COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf
+#31 CACHED
+
+#32 [web stage-1 3/3] COPY --from=build /app/dist /usr/share/nginx/html
+#32 CACHED
+
+#33 [web] exporting to image
+#33 exporting layers done
+#33 exporting manifest sha256:7c563ed57a4f95f1f15b7bc2cc9059cb41d5b2ac1764c289911674872c84adfe done
+#33 exporting config sha256:7129fb387bae6b991ab0edcd1baec0e1a62782501195dc0a1e8f298998633af1 done
+#33 exporting attestation manifest sha256:744baa6e1b1bcc7e522b9f9d5444d15dbe9907bc2eefca9d5fbc4b917f529586 0.0s done
+#33 exporting manifest list sha256:1d1704d56748ef5b16b2a88514bfc0999cb746cb4aeb653b7fd3d8ee7fa1567d 0.0s done
+#33 naming to docker.io/library/seismoscope-web:0.1.0
+#33 naming to docker.io/library/seismoscope-web:0.1.0 done
+#33 unpacking to docker.io/library/seismoscope-web:0.1.0 0.0s done
+#33 DONE 0.2s
+
+#34 [web] resolving provenance for metadata file
+#34 DONE 0.0s
+ Image seismoscope-backend:0.1.0 Built 
+ Image seismoscope-web:0.1.0 Built 
+ Container seismoscope-demo-web-1 Running 
+ Container seismoscope-demo-db-1 Running 
+ Container seismoscope-demo-migrate-1 Recreate 
+ Container seismoscope-demo-migrate-1 Recreated 
+ Container seismoscope-demo-api-1 Recreate 
+ Container seismoscope-demo-api-1 Recreated 
+ Container seismoscope-demo-db-1 Waiting 
+ Container seismoscope-demo-db-1 Healthy 
+ Container seismoscope-demo-migrate-1 Starting 
+ Container seismoscope-demo-migrate-1 Started 
+ Container seismoscope-demo-db-1 Waiting 
+ Container seismoscope-demo-migrate-1 Waiting 
+ Container seismoscope-demo-db-1 Healthy 
+ Container seismoscope-demo-migrate-1 Exited 
+ Container seismoscope-demo-api-1 Starting 
+ Container seismoscope-demo-api-1 Started 
+ Container seismoscope-demo-api-1 Waiting 
+ Container seismoscope-demo-api-1 Healthy 
+ Container seismoscope-demo-web-1 Waiting 
+ Container seismoscope-demo-db-1 Waiting 
+ Container seismoscope-demo-migrate-1 Waiting 
+ Container seismoscope-demo-api-1 Waiting 
+ Container seismoscope-demo-api-1 Healthy 
+ Container seismoscope-demo-migrate-1 Exited 
+ Container seismoscope-demo-db-1 Healthy 
+ Container seismoscope-demo-web-1 Healthy 
+SeismoScope demo ready: http://127.0.0.1:8080

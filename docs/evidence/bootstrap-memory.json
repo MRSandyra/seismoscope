@@ -1,0 +1,20 @@
+{
+  "metrics": [
+    {
+      "service": "db",
+      "memory_peak_bytes": 259080192
+    },
+    {
+      "service": "api",
+      "memory_peak_bytes": 109989888
+    },
+    {
+      "service": "worker",
+      "memory_peak_bytes": 93405184
+    }
+  ],
+  "project": "seismoscope-bootstrap-test",
+  "kind": "fresh live 30-day bootstrap",
+  "sum_individual_peaks_bytes": 462475264.0,
+  "checked_at": "2026-12-15T05:04:13.5488950Z"
+}
